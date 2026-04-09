@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo | Elite Boots</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="catalog-page">
+    
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container d-flex align-center justify-between">
+            <a href="index.html" class="logo d-flex align-center gap-sm">
+                <i class="ph-fill ph-lightning text-accent" style="font-size: 1.5rem;"></i>
+                <span class="logo-text">ELITE BOOTS</span>
+            </a>
+            
+            <div class="search-bar d-flex align-center">
+                <i class="ph ph-magnifying-glass text-secondary"></i>
+                <input type="text" placeholder="Buscar guayos (Nike, Adidas...)">
+            </div>
+
+            <nav class="nav-links d-flex gap-lg">
+                <a href="catalogo.html" class="text-primary font-bold">Catálogo</a>
+                <a href="catalogo.html?v=novedades">Novedades</a>
+                <a href="catalogo.html?v=ofertas">Ofertas</a>
+            </nav>
+
+            <div class="header-actions d-flex gap-md align-center">
+                <div class="cart-wrapper">
+                    <button class="action-btn cart-btn">
+                        <i class="ph ph-shopping-cart"></i>
+                        <span class="cart-badge">2</span>
+                    </button>
+                </div>
+                <a href="cuenta.html" class="action-btn auth-avatar"><img src="https://ui-avatars.com/api/?name=David&background=333&color=fff" alt="User"></a>
+            </div>
+        </div>
+    </header>
+
+    <main id="app">
+        <!-- Título -->
+        <div class="container section-pad catalog-hero" style="padding-bottom: 2rem;">
+            <h1 class="hero-title" style="font-size: 3.5rem; text-shadow: none;">CATÁLOGO DE GUAYOS</h1>
+            <p class="text-secondary tracking-wider text-sm uppercase mt-sm">ENCUENTRA TU PAR IDEAL | TECNOLOGÍA Y RENDIMIENTO</p>
+        </div>
+
+        <!-- Layout Catálogo (Sidebar + Grid) -->
+        <div class="container layout-catalog mb-xl">
+            <!-- Filtros (Sidebar) -->
+            <aside class="sidebar-filters">
+                <div class="d-flex justify-between align-center mb-md filter-header">
+                    <h3 class="d-flex align-center gap-sm text-sm"><i class="ph ph-faders"></i> FILTROS</h3>
+                    <button type="button" id="catalog-clear-filters" class="text-xs text-accent font-bold bg-transparent border-none cursor-pointer hover-text-primary" style="padding: 0;">Limpiar</button>
+                </div>
+
+                <div class="filter-group">
+                    <div class="filter-title d-flex justify-between align-center">PRECIO <i class="ph ph-caret-down"></i></div>
+                    <div class="filter-content price-slider-wrapper">
+                        <div class="range-track" id="catalog-range-track">
+                            <div class="range-progress" id="catalog-range-progress"></div>
+                            <div class="range-thumb left" id="catalog-thumb-min"></div>
+                            <div class="range-thumb catalog-thumb-max" id="catalog-thumb-max"></div>
+                        </div>
+                        <label class="text-xs text-secondary d-block mt-sm" for="catalog-input-min">Mínimo</label>
+                        <input type="range" id="catalog-input-min" min="200000" max="1200000" step="10000" value="200000" class="catalog-range-input w-100">
+                        <label class="text-xs text-secondary d-block mt-sm" for="catalog-input-max">Máximo</label>
+                        <input type="range" id="catalog-input-max" min="200000" max="1200000" step="10000" value="1200000" class="catalog-range-input w-100">
+                        <div class="d-flex justify-between text-secondary text-xs mt-sm">
+                            <span id="catalog-price-label-min">$200.000</span>
+                            <span id="catalog-price-label-max">$1.200.000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <div class="filter-title d-flex justify-between align-center">CATEGORÍA <i class="ph ph-caret-up"></i></div>
+                    <div class="filter-content">
+                        <label class="checkbox-container">Natural FG <input type="checkbox" data-catalog-surface value="FG"><span class="checkmark"></span></label>
+                        <label class="checkbox-container">Sintética AG <input type="checkbox" data-catalog-surface value="AG"><span class="checkmark"></span></label>
+                        <label class="checkbox-container">Microfútbol TF <input type="checkbox" data-catalog-surface value="TF"><span class="checkmark"></span></label>
+                        <label class="checkbox-container">Sala IN <input type="checkbox" data-catalog-surface value="IN"><span class="checkmark"></span></label>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <div class="filter-title d-flex justify-between align-center">MARCA <i class="ph ph-caret-up"></i></div>
+                    <div class="filter-content">
+                        <label class="checkbox-container">Nike <input type="checkbox" data-catalog-brand value="nike"><span class="checkmark"></span></label>
+                        <label class="checkbox-container">Adidas <input type="checkbox" data-catalog-brand value="adidas"><span class="checkmark"></span></label>
+                        <label class="checkbox-container">Puma <input type="checkbox" data-catalog-brand value="puma"><span class="checkmark"></span></label>
+                        <label class="checkbox-container">New Balance <input type="checkbox" data-catalog-brand value="newbalance"><span class="checkmark"></span></label>
+                        <label class="checkbox-container">Mizuno <input type="checkbox" data-catalog-brand value="mizuno"><span class="checkmark"></span></label>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <div class="filter-title d-flex justify-between align-center">TALLA (US) <i class="ph ph-caret-up"></i></div>
+                    <div class="filter-content size-grid catalog-filter-sizes">
+                        <button type="button" class="size-btn" data-catalog-size="38">38</button>
+                        <button type="button" class="size-btn" data-catalog-size="39">39</button>
+                        <button type="button" class="size-btn" data-catalog-size="40">40</button>
+                        <button type="button" class="size-btn" data-catalog-size="41">41</button>
+                        <button type="button" class="size-btn" data-catalog-size="42">42</button>
+                        <button type="button" class="size-btn" data-catalog-size="43">43</button>
+                        <button type="button" class="size-btn" data-catalog-size="44">44</button>
+                        <button type="button" class="size-btn" data-catalog-size="45">45</button>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <div class="filter-title d-flex justify-between align-center">COLOR <i class="ph ph-caret-up"></i></div>
+                    <div class="filter-content color-list d-flex gap-sm flex-wrap catalog-filter-colors">
+                        <button type="button" class="color-dot" data-catalog-color="black" style="background-color: #000; border: 1px solid #333;" aria-label="Negro"></button>
+                        <button type="button" class="color-dot" data-catalog-color="neon" style="background-color: var(--color-accent);" aria-label="Neón"></button>
+                        <button type="button" class="color-dot" data-catalog-color="white" style="background-color: #fff; border: 1px solid #ccc;" aria-label="Blanco"></button>
+                        <button type="button" class="color-dot" data-catalog-color="red" style="background-color: #ef4444;" aria-label="Rojo"></button>
+                        <button type="button" class="color-dot" data-catalog-color="blue" style="background-color: #3b82f6;" aria-label="Azul"></button>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Main Catalog Content -->
+            <div class="catalog-content">
+                <!-- Toolbar -->
+                <div class="catalog-toolbar d-flex justify-between align-center mb-xl bg-surface p-sm rounded border-light flex-wrap gap-sm">
+                    <div id="catalog-toolbar-stats" class="text-secondary text-sm">Cargando…</div>
+                    <div class="d-flex align-center gap-md">
+                        <div class="d-flex gap-sm tool-icons text-secondary">
+                            <button type="button" class="icon-btn active" data-catalog-view="grid" title="Vista cuadrícula" aria-label="Vista cuadrícula"><i class="ph-fill ph-squares-four"></i></button>
+                            <button type="button" class="icon-btn" data-catalog-view="list" title="Vista lista" aria-label="Vista lista"><i class="ph ph-list"></i></button>
+                        </div>
+                        <div class="sort-select d-flex align-center bg-main rounded px-sm border-light">
+                            <span class="text-xs text-secondary uppercase tracking-wider mr-sm">Ordenar Por</span>
+                            <select id="catalog-sort-select" class="text-primary bg-transparent text-sm font-bold border-none outline-none p-xs">
+                                <option value="recommended">Recomendados</option>
+                                <option value="price-asc">Menor a Mayor Precio</option>
+                                <option value="price-desc">Mayor a Menor Precio</option>
+                                <option value="new">Nuevos</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="catalog-products-grid" class="grid catalog-products-grid mb-xl"></div>
+
+                <div class="text-center mt-xl mb-xl">
+                    <button type="button" id="catalog-load-more" class="btn btn-primary" style="width: 100%; max-width: 500px; padding: 1rem; font-size: 1.125rem;">CARGAR MÁS PRODUCTOS</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Props Bottom -->
+        <div class="value-props mt-xl mb-xl">
+            <div class="container d-flex justify-between align-center text-center">
+                <div class="prop-item">
+                    <h4 class="text-accent uppercase tracking-wider mb-sm">ENVÍOS GRATIS</h4>
+                    <p class="text-secondary text-xs uppercase">EN TODAS TUS COMPRAS SUPERIORES A $300K</p>
+                </div>
+                <div class="prop-item">
+                    <h4 class="text-accent uppercase tracking-wider mb-sm">GARANTÍA ÉLITE</h4>
+                    <p class="text-secondary text-xs uppercase">100% PRODUCTOS ORIGINALES DE ALTA GAMA</p>
+                </div>
+                <div class="prop-item">
+                    <h4 class="text-accent uppercase tracking-wider mb-sm">CAMBIOS FÁCILES</h4>
+                    <p class="text-secondary text-xs uppercase">30 DÍAS PARA ASEGURAR TU TALLA PERFECTA</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER IGUAL AL INDEX -->
+    <footer class="footer">
+        <div class="container grid footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="logo d-flex align-center gap-sm">
+                    <i class="ph-fill ph-lightning text-accent" style="font-size: 1.5rem;"></i>
+                    <span class="logo-text">ELITE BOOTS</span>
+                </a>
+                <p class="text-secondary mt-sm text-sm">La tienda #1 de guayos de alta gama en Colombia. Tecnología, rendimiento y estilo para el campo.</p>
+                <div class="social-links d-flex gap-sm mt-md">
+                    <a href="#"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="#"><i class="ph ph-facebook-logo"></i></a>
+                    <a href="#"><i class="ph ph-twitter-logo"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Navegación</h4>
+                <ul>
+                    <li><a href="catalogo.html">Nuevos Lanzamientos</a></li>
+                    <li><a href="catalogo.html">Ofertas</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Soporte</h4>
+                <ul>
+                    <li><a href="#">Envíos y Entregas</a></li>
+                    <li><a href="#">Devoluciones</a></li>
+                    <li><a href="#">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Pagos Seguros</h4>
+                <div class="payment-methods d-flex gap-sm mt-md">
+                    <div class="payment-badge">PSE</div>
+                    <div class="payment-badge">VISA</div>
+                    <div class="payment-badge">MC</div>
+                </div>
+                <p class="text-tertiary mt-sm text-xs">Transacciones 100% seguras e integradas.</p>
+            </div>
+        </div>
+        <div class="container footer-bottom d-flex justify-between align-center text-secondary text-xs mt-xl">
+            <span>&copy; 2026 ELITE BOOTS, David Ospina. Todos los derechos reservados.</span>
+            <div class="d-flex gap-md">
+                <a href="#">Términos</a>
+                <a href="#">Privacidad</a>
+                <a href="#">Soporte</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- OVERLAYS (CARRITO Y BÚSQUEDA) — mismos que index para que main.js funcione -->
+    <div id="overlay-backdrop" class="overlay-backdrop"></div>
+
+    <div id="search-modal" class="search-modal custom-scrollbar">
+        <div class="search-modal-header d-flex justify-between align-center mb-md">
+            <div class="search-bar d-flex align-center w-100" style="max-width: none;">
+                <i class="ph ph-magnifying-glass text-secondary"></i>
+                <input type="text" placeholder="NIKE MERCURIAL..." id="advanced-search-input" value="NIKE MERCUR">
+                <button id="close-search" class="icon-btn text-secondary"><i class="ph ph-x"></i></button>
+            </div>
+        </div>
+        <div class="search-modal-content">
+            <h5 class="text-xs text-secondary uppercase tracking-wider mb-sm">PRODUCTOS SUGERIDOS</h5>
+            <div id="search-suggestions" class="d-flex flex-column gap-sm mb-lg"></div>
+
+            <h5 class="text-xs text-secondary uppercase tracking-wider mb-sm">BÚSQUEDAS RECIENTES</h5>
+            <ul id="search-recents" class="text-sm text-secondary mb-lg d-flex flex-column gap-xs"></ul>
+
+            <h5 class="text-xs text-secondary uppercase tracking-wider mb-sm">COINCIDENCIAS SKU</h5>
+            <div id="search-sku" class="sku-match mb-xl bg-main border-light p-md rounded d-flex align-center justify-between">
+                <div class="d-flex align-center gap-sm">
+                    <i class="ph ph-barcode text-accent" style="font-size: 1.5rem;"></i>
+                    <div>
+                        <div class="text-xs text-secondary">Código de producto encontrado</div>
+                        <div class="text-accent font-bold">SKU: NIKE-MV15-V</div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="btn btn-primary w-100" style="padding: 1rem;">Ver todos los resultados (18)</button>
+        </div>
+    </div>
+
+    <div id="cart-sidebar" class="cart-sidebar d-flex flex-column">
+        <div class="cart-header d-flex justify-between align-center p-md border-bottom border-light">
+            <h3 class="d-flex align-center gap-sm font-bold m-0"><i class="ph ph-shopping-bag text-accent"></i> TU CARRITO (<span class="cart-count-label">0</span>)</h3>
+            <button type="button" id="close-cart" class="icon-btn text-secondary" aria-label="Cerrar carrito"><i class="ph ph-x"></i></button>
+        </div>
+
+        <div id="cart-items-root" class="cart-items custom-scrollbar p-md flex-1" style="overflow-y: auto;" aria-live="polite"></div>
+
+        <div class="cart-footer p-md border-top border-light bg-surface mt-auto">
+            <div class="d-flex justify-between text-sm mb-sm text-secondary">
+                <span>Subtotal</span>
+                <span class="js-cart-subtotal">$0</span>
+            </div>
+            <div class="d-flex justify-between text-sm mb-md">
+                <span class="text-secondary">Envío</span>
+                <span class="text-accent font-bold uppercase tracking-wider">Gratis</span>
+            </div>
+
+            <div class="d-flex justify-between align-center mb-lg border-top border-light pt-sm pb-sm">
+                <span class="font-bold uppercase tracking-wider">Total</span>
+                <span class="font-heading js-cart-total" style="font-size: 1.5rem; font-weight: 700;">$0</span>
+            </div>
+
+            <button type="button" class="btn btn-primary w-100 mb-md" style="padding: 1rem; font-size: 1.125rem;">Finalizar Compra</button>
+            <div class="text-center">
+                <a href="catalogo.html" class="text-xs text-secondary hover-text-primary">Seguir comprando</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="products-data.js"></script>
+    <script src="main.js"></script>
+    <script src="catalog.js"></script>
+</body>
+</html>

@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nike Mercurial Vapor 15 | Elite Boots</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container d-flex align-center justify-between">
+            <a href="index.html" class="logo d-flex align-center gap-sm">
+                <i class="ph-fill ph-lightning text-accent" style="font-size: 1.5rem;"></i>
+                <span class="logo-text">ELITE BOOTS</span>
+            </a>
+            
+            <div class="search-bar d-flex align-center">
+                <i class="ph ph-magnifying-glass text-secondary"></i>
+                <input type="text" placeholder="Buscar guayos (Nike, Adidas...)">
+            </div>
+
+            <nav class="nav-links d-flex gap-lg">
+                <a href="catalogo.html">Catálogo</a>
+                <a href="catalogo.html?v=novedades">Novedades</a>
+                <a href="catalogo.html?v=ofertas">Ofertas</a>
+            </nav>
+
+            <div class="header-actions d-flex gap-md align-center">
+                <div class="cart-wrapper">
+                    <button class="action-btn cart-btn">
+                        <i class="ph ph-shopping-cart"></i>
+                        <span class="cart-badge">2</span>
+                    </button>
+                </div>
+                <a href="cuenta.html" class="action-btn auth-avatar"><img src="https://ui-avatars.com/api/?name=David&background=333&color=fff" alt="User"></a>
+            </div>
+        </div>
+    </header>
+
+    <main id="app">
+        
+        <!-- Product Detail Section -->
+        <section id="product-detail" class="container section-pad pd-layout"
+            data-product-id="nike-mercurial-v15-elite-fg"
+            data-product-name="Nike Mercurial Vapor 15 Elite FG"
+            data-product-price="899900"
+            data-product-image="https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=200&auto=format&fit=crop">
+            
+            <!-- Left: Gallery -->
+            <div class="pd-gallery">
+                <div class="pd-main-img d-flex align-center justify-center bg-surface rounded mb-sm" style="height: 500px;">
+                    <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&auto=format&fit=crop" alt="Mercurial Volt" style="width: 80%; object-fit: contain; filter: drop-shadow(0 20px 20px rgba(0,0,0,0.6));">
+                </div>
+                <div class="pd-thumbnails d-flex align-center justify-center gap-sm">
+                    <button type="button" class="icon-btn text-secondary" data-thumb-nav="prev" aria-label="Anterior"><i class="ph ph-caret-left"></i></button>
+                    <div id="pd-thumbs" class="d-flex align-center justify-center gap-sm" style="flex: 1; min-width: 0;"></div>
+                    <button type="button" class="icon-btn text-secondary" data-thumb-nav="next" aria-label="Siguiente"><i class="ph ph-caret-right"></i></button>
+                </div>
+            </div>
+
+            <!-- Right: Info -->
+            <div class="pd-info">
+                <div class="d-flex justify-between align-center mb-sm">
+                    <div class="d-flex align-center gap-sm text-xs font-bold uppercase tracking-wider">
+                        <span class="text-accent">NUEVO LANZAMIENTO</span>
+                        <span class="text-secondary"><i class="ph ph-check-circle"></i> Producto Auténtico</span>
+                    </div>
+                </div>
+                
+                <h1 class="pd-title uppercase text-primary mb-sm">NIKE MERCURIAL VAPOR 15 ELITE FG</h1>
+                
+                <div class="pd-price-block d-flex align-center gap-md mb-md">
+                    <h2 class="pd-price m-0">$899,900 COP</h2>
+                    <span class="pd-price-old text-secondary text-sm" style="text-decoration: line-through;">$1,100,000 COP</span>
+                </div>
+                
+                <div class="product-status d-flex align-center gap-xs text-secondary text-xs font-bold mb-xl">
+                    <div class="status-dot"></div> STOCK DISPONIBLE: <span class="text-primary">12 UNIDADES</span>
+                </div>
+
+                <div class="pd-variant mb-xl">
+                    <div class="d-flex justify-between align-center mb-sm">
+                        <span class="text-xs uppercase tracking-wider text-secondary">COLOR: <strong class="text-primary">VOLT</strong></span>
+                    </div>
+                    <div class="color-list d-flex gap-sm">
+                        <button class="color-dot active" style="background-color: var(--color-accent); width: 24px; height: 24px; box-shadow: 0 0 0 2px black, 0 0 0 4px var(--color-accent);"></button>
+                        <button class="color-dot" style="background-color: #000; border: 1px solid #333; width: 24px; height: 24px;"></button>
+                        <button class="color-dot" style="background-color: #fff; border: 1px solid #ccc; width: 24px; height: 24px;"></button>
+                    </div>
+                </div>
+
+                <div class="pd-variant mb-xl">
+                    <div class="d-flex justify-between align-center mb-sm">
+                        <span class="text-xs uppercase tracking-wider text-secondary">TALLA (US)</span>
+                        <a href="#" class="text-accent text-xs font-bold">Guía de Tallas</a>
+                    </div>
+                    <div class="size-grid">
+                        <button class="size-btn">39</button>
+                        <button class="size-btn">40</button>
+                        <button class="size-btn">41</button>
+                        <button class="size-btn active">42</button>
+                        <button class="size-btn">43</button>
+                        <button class="size-btn">44</button>
+                        <button class="size-btn">45</button>
+                        <button class="size-btn">46</button>
+                    </div>
+                </div>
+
+                <div class="pd-actions d-flex flex-column gap-sm mb-lg">
+                    <button class="btn btn-primary w-100" style="padding: 1rem;"><i class="ph-bold ph-shopping-cart"></i> AÑADIR AL CARRITO</button>
+                    <button class="btn btn-outline w-100 uppercase" style="padding: 1rem; border-color: var(--color-border);">COMPRAR AHORA</button>
+                </div>
+
+                <div class="pd-badges grid" style="grid-template-columns: repeat(3, 1fr); gap: 1rem; border-top: 1px solid var(--color-border); padding-top: 1.5rem;">
+                    <div class="badge-item text-center">
+                        <i class="ph ph-truck text-accent" style="font-size: 1.5rem;"></i>
+                        <p class="text-xs text-secondary mt-xs uppercase mt-sm">Envío Express</p>
+                    </div>
+                    <div class="badge-item text-center">
+                        <i class="ph ph-lightning text-accent" style="font-size: 1.5rem;"></i>
+                        <p class="text-xs text-secondary mt-xs uppercase mt-sm">Alto Rendimiento</p>
+                    </div>
+                    <div class="badge-item text-center">
+                        <i class="ph ph-shield-check text-accent" style="font-size: 1.5rem;"></i>
+                        <p class="text-xs text-secondary mt-xs uppercase mt-sm">Garantía Elite</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tabs Section -->
+        <section class="container section-pad pt-0">
+            <h3 class="hero-title mb-md" style="font-size: 1.5rem;">DESCRIPCIÓN TÉCNICA</h3>
+            <div class="tabs-header d-flex gap-lg border-bottom border-light mb-xl">
+                <button class="tab-btn active text-accent font-bold" data-tab="details" style="padding-bottom: 1rem; border-bottom: 2px solid var(--color-accent);">Detalles</button>
+                <button class="tab-btn text-secondary" data-tab="specs" style="padding-bottom: 1rem;">Especificaciones</button>
+                <button class="tab-btn text-secondary" data-tab="reviews" style="padding-bottom: 1rem;">Reseñas</button>
+            </div>
+            
+            <div class="tab-content" style="max-width: 800px;">
+                <!-- Detalles -->
+                <div id="tab-details" class="tab-panel">
+                    <h4 id="tab-details-title" class="text-accent mb-md" style="font-size: 1.125rem;">Rendimiento que Desafía la Velocidad</h4>
+                    <p id="tab-details-body" class="text-secondary mb-lg" style="line-height: 1.8;">
+                        Las Nike Mercurial Vapor 15 Elite FG cuentan con un diseño que utiliza la tecnología <strong>Zoom Air</strong> específica para el fútbol, proporcionando una sensación elástica debajo del pie que te ayuda a moverte más rápido en el campo.
+                    </p>
+                </div>
+
+                <!-- Especificaciones -->
+                <div id="tab-specs" class="tab-panel" style="display: none;">
+                    <ul id="tab-specs-list" class="d-flex flex-column gap-sm text-secondary text-sm">
+                        <li><i class="ph-fill ph-check-circle text-accent mr-sm"></i> Unidad Zoom Air de 3/4 de longitud para máxima respuesta.</li>
+                        <li><i class="ph-fill ph-check-circle text-accent mr-sm"></i> Material Vaporposite+ para un control superior a altas velocidades.</li>
+                        <li><i class="ph-fill ph-check-circle text-accent mr-sm"></i> Estructura de velocidad fabricada con un material fino y resistente.</li>
+                    </ul>
+                </div>
+
+                <!-- Reseñas -->
+                <div id="tab-reviews" class="tab-panel" style="display: none;">
+                    <div id="reviews-list" class="d-flex flex-column gap-md mb-md text-sm text-secondary"></div>
+                    <form id="review-form" class="bg-surface border-light rounded p-md mt-md">
+                        <h4 class="text-primary text-sm mb-sm">Escribe tu reseña</h4>
+                        <div class="d-flex gap-sm mb-sm">
+                            <input id="review-name" type="text" placeholder="Tu nombre" class="auth-input" style="background: var(--color-bg-main); border: 1px solid var(--color-border); border-radius: 6px; padding: 0.6rem;" required>
+                            <select id="review-rating" class="auth-input" style="max-width: 120px; background: var(--color-bg-main); border: 1px solid var(--color-border); border-radius: 6px; padding: 0.6rem;" required>
+                                <option value="5">5 ⭐</option>
+                                <option value="4">4 ⭐</option>
+                                <option value="3">3 ⭐</option>
+                                <option value="2">2 ⭐</option>
+                                <option value="1">1 ⭐</option>
+                            </select>
+                        </div>
+                        <textarea id="review-text" rows="3" placeholder="¿Qué te pareció este modelo?" class="auth-input" style="width: 100%; background: var(--color-bg-main); border: 1px solid var(--color-border); border-radius: 6px; padding: 0.6rem; resize: vertical;" required></textarea>
+                        <button type="submit" class="btn btn-primary w-100 mt-sm" style="padding: 0.75rem; font-size: 0.9rem;">Enviar reseña</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Productos Relacionados -->
+        <section class="container section-pad pt-0">
+            <div class="d-flex justify-between align-center mb-lg">
+                <h3 class="hero-title" style="font-size: 1.5rem;">PRODUCTOS RELACIONADOS</h3>
+                <div class="d-flex gap-sm">
+                    <button class="icon-btn bg-surface"><i class="ph ph-caret-left"></i></button>
+                    <button class="icon-btn bg-surface"><i class="ph ph-caret-right"></i></button>
+                </div>
+            </div>
+
+            <div id="related-products-grid" class="grid products-grid"></div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER IGUAL AL INDEX -->
+    <footer class="footer">
+        <div class="container grid footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="logo d-flex align-center gap-sm">
+                    <i class="ph-fill ph-lightning text-accent" style="font-size: 1.5rem;"></i>
+                    <span class="logo-text">ELITE BOOTS</span>
+                </a>
+                <p class="text-secondary mt-sm text-sm">La tienda #1 de guayos de alta gama en Colombia. Tecnología, rendimiento y estilo para el campo.</p>
+                <div class="social-links d-flex gap-sm mt-md">
+                    <a href="#"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="#"><i class="ph ph-facebook-logo"></i></a>
+                    <a href="#"><i class="ph ph-twitter-logo"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Navegación</h4>
+                <ul>
+                    <li><a href="catalogo.html">Nuevos Lanzamientos</a></li>
+                    <li><a href="catalogo.html">Hombre</a></li>
+                    <li><a href="catalogo.html">Mujer</a></li>
+                    <li><a href="catalogo.html">Ofertas</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Soporte</h4>
+                <ul>
+                    <li><a href="#">Envíos y Entregas</a></li>
+                    <li><a href="#">Devoluciones</a></li>
+                    <li><a href="#">Guía de Tallas</a></li>
+                    <li><a href="#">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Pagos Seguros</h4>
+                <div class="payment-methods d-flex gap-sm mt-md">
+                    <div class="payment-badge">PSE</div>
+                    <div class="payment-badge">VISA</div>
+                    <div class="payment-badge">MC</div>
+                </div>
+                <p class="text-tertiary mt-sm text-xs">Transacciones 100% seguras e integradas.</p>
+            </div>
+        </div>
+        <div class="container footer-bottom d-flex justify-between align-center text-secondary text-xs mt-xl">
+            <span>&copy; 2026 ELITE BOOTS. Todos los derechos reservados.</span>
+            <div class="d-flex gap-md">
+                <a href="#">Términos</a>
+                <a href="#">Privacidad</a>
+                <a href="#">Soporte</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- OVERLAYS (CARRITO Y BÚSQUEDA) — mismos que index para que main.js funcione -->
+    <div id="overlay-backdrop" class="overlay-backdrop"></div>
+
+    <div id="search-modal" class="search-modal custom-scrollbar">
+        <div class="search-modal-header d-flex justify-between align-center mb-md">
+            <div class="search-bar d-flex align-center w-100" style="max-width: none;">
+                <i class="ph ph-magnifying-glass text-secondary"></i>
+                <input type="text" placeholder="NIKE MERCURIAL..." id="advanced-search-input" value="NIKE MERCUR">
+                <button id="close-search" class="icon-btn text-secondary"><i class="ph ph-x"></i></button>
+            </div>
+        </div>
+        <div class="search-modal-content">
+            <h5 class="text-xs text-secondary uppercase tracking-wider mb-sm">PRODUCTOS SUGERIDOS</h5>
+            <div id="search-suggestions" class="d-flex flex-column gap-sm mb-lg"></div>
+
+            <h5 class="text-xs text-secondary uppercase tracking-wider mb-sm">BÚSQUEDAS RECIENTES</h5>
+            <ul id="search-recents" class="text-sm text-secondary mb-lg d-flex flex-column gap-xs"></ul>
+
+            <h5 class="text-xs text-secondary uppercase tracking-wider mb-sm">COINCIDENCIAS SKU</h5>
+            <div id="search-sku" class="sku-match mb-xl bg-main border-light p-md rounded d-flex align-center justify-between">
+                <div class="d-flex align-center gap-sm">
+                    <i class="ph ph-barcode text-accent" style="font-size: 1.5rem;"></i>
+                    <div>
+                        <div class="text-xs text-secondary">Código de producto encontrado</div>
+                        <div class="text-accent font-bold">SKU: NIKE-MV15-V</div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="btn btn-primary w-100" style="padding: 1rem;">Ver todos los resultados (18)</button>
+        </div>
+    </div>
+
+    <div id="cart-sidebar" class="cart-sidebar d-flex flex-column">
+        <div class="cart-header d-flex justify-between align-center p-md border-bottom border-light">
+            <h3 class="d-flex align-center gap-sm font-bold m-0"><i class="ph ph-shopping-bag text-accent"></i> TU CARRITO (<span class="cart-count-label">0</span>)</h3>
+            <button type="button" id="close-cart" class="icon-btn text-secondary" aria-label="Cerrar carrito"><i class="ph ph-x"></i></button>
+        </div>
+
+        <div id="cart-items-root" class="cart-items custom-scrollbar p-md flex-1" style="overflow-y: auto;" aria-live="polite"></div>
+
+        <div class="cart-footer p-md border-top border-light bg-surface mt-auto">
+            <div class="d-flex justify-between text-sm mb-sm text-secondary">
+                <span>Subtotal</span>
+                <span class="js-cart-subtotal">$0</span>
+            </div>
+            <div class="d-flex justify-between text-sm mb-md">
+                <span class="text-secondary">Envío</span>
+                <span class="text-accent font-bold uppercase tracking-wider">Gratis</span>
+            </div>
+
+            <div class="d-flex justify-between align-center mb-lg border-top border-light pt-sm pb-sm">
+                <span class="font-bold uppercase tracking-wider">Total</span>
+                <span class="font-heading js-cart-total" style="font-size: 1.5rem; font-weight: 700;">$0</span>
+            </div>
+
+            <button type="button" class="btn btn-primary w-100 mb-md" style="padding: 1rem; font-size: 1.125rem;">Finalizar Compra</button>
+            <div class="text-center">
+                <a href="catalogo.html" class="text-xs text-secondary hover-text-primary">Seguir comprando</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="products-data.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

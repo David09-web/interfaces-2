@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Boots | Domina la Cancha</title>
+    <meta name="description" content="Tienda online de botas de fútbol premium. Encuentra guayos Nike, Adidas, Puma y más. Envío gratis y garantía Elite.">
+    
+    <!-- Google Fonts: Inter para cuerpos, Oswald para títulos agresivos -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons para iconografía moderna -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- Estilos Globales -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <header class="header">
+        <div class="container d-flex align-center justify-between">
+            <a href="index.html" class="logo d-flex align-center gap-sm">
+                <i class="ph-fill ph-lightning text-accent" style="font-size: 1.5rem;"></i>
+                <span class="logo-text">ELITE BOOTS</span>
+            </a>
+            
+            <div class="search-bar d-flex align-center">
+                <i class="ph ph-magnifying-glass text-secondary"></i>
+                <input type="text" placeholder="Buscar guayos (Nike, Adidas...)">
+            </div>
+
+            <nav class="nav-links d-flex gap-lg">
+                <a href="catalogo.html">Catálogo</a>
+                <a href="catalogo.html?v=novedades">Novedades</a>
+                <a href="catalogo.html?v=ofertas">Ofertas</a>
+            </nav>
+
+            <div class="header-actions d-flex gap-md align-center">
+                <div class="cart-wrapper">
+                    <button class="action-btn cart-btn">
+                        <i class="ph ph-shopping-cart"></i>
+                        <span class="cart-badge">2</span>
+                    </button>
+                </div>
+                <a href="cuenta.html" class="action-btn auth-avatar"><img src="https://ui-avatars.com/api/?name=David&background=333&color=fff" alt="User"></a>
+            </div>
+        </div>
+    </header>
+
+    <main id="app">
+        <!-- Hero Section -->
+        <section class="hero d-flex align-center">
+            <div class="hero-bg">
+                <img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&q=80&w=2400" alt="Fondo Estadio">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="container hero-content">
+                <span class="badge-new">EDICIÓN LIMITADA</span>
+                <h1 class="hero-title mt-md">DOMINA LA CANCHA<br><span class="text-accent">NUEVA COLECCIÓN</span><br><span class="text-accent">2026</span></h1>
+                <p class="hero-desc mt-md text-secondary">Siente la velocidad explosiva y el control total con la tecnología Mercurial de próxima generación. Diseñados para los jugadores más rápidos del planeta.</p>
+                <div class="hero-actions d-flex gap-md mt-xl">
+                    <a href="catalogo.html" class="btn btn-primary">COMPRAR AHORA <i class="ph-bold ph-arrow-right"></i></a>
+                    <a href="catalogo.html" class="btn btn-outline">VER COLECCIÓN</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categorías Destacadas -->
+        <section class="categories container section-pad">
+            <div class="section-header d-flex justify-between align-center mb-xl">
+                <div>
+                    <span class="text-accent text-xs font-bold uppercase tracking-wider">Explora por superficie</span>
+                    <h2 class="section-title">CATEGORÍAS DESTACADAS</h2>
+                </div>
+                <a href="catalogo.html" class="link-view-all text-sm d-flex align-center gap-xs text-secondary">VER TODAS <i class="ph ph-caret-right"></i></a>
+            </div>
+            <div class="grid categories-grid">
+                <a href="catalogo.html" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&w=600" alt="Natural FG">
+                    <div class="category-info text-center">
+                        <i class="ph ph-activity text-accent"></i>
+                        <h3>NATURAL FG</h3>
+                    </div>
+                </a>
+                <a href="catalogo.html" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=600" alt="Sintética AG">
+                    <div class="category-info text-center">
+                        <i class="ph ph-target text-accent"></i>
+                        <h3>SINTÉTICA AG</h3>
+                    </div>
+                </a>
+                <a href="catalogo.html" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1511886929837-354d827aae26?auto=format&fit=crop&w=600" alt="Turf TF">
+                    <div class="category-info text-center">
+                        <i class="ph ph-shield-check text-accent"></i>
+                        <h3>TURF TF</h3>
+                    </div>
+                </a>
+                <a href="catalogo.html" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1551280857-2b9eb00d8cc4?auto=format&fit=crop&w=600" alt="Indoor IN">
+                    <div class="category-info text-center">
+                        <i class="ph ph-lightning text-accent"></i>
+                        <h3>INDOOR IN</h3>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Destacados de la semana -->
+        <section class="featured container section-pad">
+            <div class="section-header d-flex justify-between align-center mb-xl">
+                <div class="d-flex align-center gap-md">
+                    <div class="icon-box p-sm bg-surface rounded"><i class="ph ph-trend-up text-accent" style="font-size: 2rem;"></i></div>
+                    <div>
+                        <h2 class="section-title">DESTACADOS DE LA SEMANA</h2>
+                        <span class="text-secondary text-xs uppercase tracking-wider">LOS MODELOS MÁS DESEADOS POR LA ÉLITE</span>
+                    </div>
+                </div>
+                <div class="slider-controls d-flex gap-sm">
+                    <button class="slider-btn action-btn"><i class="ph ph-caret-left"></i></button>
+                    <button class="slider-btn action-btn"><i class="ph ph-caret-right"></i></button>
+                </div>
+            </div>
+            <div id="home-featured-grid" class="grid products-grid"></div>
+        </section>
+
+        <!-- Banner Elite -->
+        <section class="container section-pad mb-xl">
+            <div class="promo-banner d-flex align-center justify-between">
+                <div>
+                    <div class="d-flex align-center gap-sm mb-sm text-accent text-sm font-bold tracking-wider">
+                        <i class="ph-fill ph-medal"></i> PROGRAMA ÉLITE
+                    </div>
+                    <h2 class="promo-title">ÚNETE Y OBTÉN<br><span class="text-accent">20% DE DESCUENTO</span></h2>
+                </div>
+                <div>
+                    <p class="text-sm text-secondary mb-md" style="max-width: 320px;">Sé el primero en recibir lanzamientos exclusivos, acceso a preventas y beneficios personalizados.</p>
+                    <a href="registro.html" class="btn btn-white text-inverse font-bold">REGÍSTRATE GRATIS</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container grid footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="logo d-flex align-center gap-sm">
+                    <i class="ph-fill ph-lightning text-accent" style="font-size: 1.5rem;"></i>
+                    <span class="logo-text">ELITE BOOTS</span>
+                </a>
+                <p class="text-secondary mt-sm text-sm">La tienda #1 de guayos de alta gama en Colombia. Tecnología, rendimiento y estilo para el campo.</p>
+                <div class="social-links d-flex gap-sm mt-md">
+                    <a href="#"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="#"><i class="ph ph-facebook-logo"></i></a>
+                    <a href="#"><i class="ph ph-twitter-logo"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Navegación</h4>
+                <ul>
+                    <li><a href="catalogo.html">Nuevos Lanzamientos</a></li>
+                    <li><a href="catalogo.html">Hombre</a></li>
+                    <li><a href="catalogo.html">Mujer</a></li>
+                    <li><a href="catalogo.html">Ofertas</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Soporte</h4>
+                <ul>
+                    <li><a href="#">Envíos y Entregas</a></li>
+                    <li><a href="#">Devoluciones</a></li>
+                    <li><a href="#">Guía de Tallas</a></li>
+                    <li><a href="#">Contacto</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Pagos Seguros</h4>
+                <div class="payment-methods d-flex gap-sm mt-md">
+                    <div class="payment-badge">PSE</div>
+                    <div class="payment-badge">VISA</div>
+                    <div class="payment-badge">MC</div>
+                </div>
+                <p class="text-tertiary mt-sm text-xs">Transacciones 100% seguras e integradas.</p>
+            </div>
+        </div>
+        <div class="container footer-bottom d-flex justify-between align-center text-secondary text-xs mt-xl">
+            <span>&copy; 2026 ELITE BOOTS. Todos los derechos reservados.</span>
+            <div class="d-flex gap-md">
+                <a href="#">Términos</a>
+                <a href="#">Privacidad</a>
+                <a href="#">Soporte</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- OVERLAYS (CARRITO Y BÚSQUEDA) -->
+    
+    <!-- Backdrop oscuro -->
+    <div id="overlay-backdrop" class="overlay-backdrop"></div>
+
+    <!-- Modal de Búsqueda Avanzada -->
+    <div id="search-modal" class="search-modal custom-scrollbar">
+        <div class="search-modal-header d-flex justify-between align-center mb-md">
+            <div class="search-bar d-flex align-center w-100" style="max-width: none;">
+                <i class="ph ph-magnifying-glass text-secondary"></i>
+                <input type="text" placeholder="NIKE MERCURIAL..." id="advanced-search-input" value="NIKE MERCUR">
+                <button id="close-search" class="icon-btn text-secondary"><i class="ph ph-x"></i></button>
+            </div>
+        </div>
+        <div class="search-modal-content">
+            <h5 class="text-xs text-secondary uppercase tracking-wider mb-sm">PRODUCTOS SUGERIDOS</h5>
+            <div id="search-suggestions" class="d-flex flex-column gap-sm mb-lg"></div>
+
+            <h5 class="text-xs text-secondary uppercase tracking-wider mb-sm">BÚSQUEDAS RECIENTES</h5>
+            <ul id="search-recents" class="text-sm text-secondary mb-lg d-flex flex-column gap-xs"></ul>
+
+            <h5 class="text-xs text-secondary uppercase tracking-wider mb-sm">COINCIDENCIAS SKU</h5>
+            <div id="search-sku" class="sku-match mb-xl bg-main border-light p-md rounded d-flex align-center justify-between">
+                <div class="d-flex align-center gap-sm">
+                    <i class="ph ph-barcode text-accent" style="font-size: 1.5rem;"></i>
+                    <div>
+                        <div class="text-xs text-secondary">Código de producto encontrado</div>
+                        <div class="text-accent font-bold">SKU: NIKE-MV15-V</div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="btn btn-primary w-100" style="padding: 1rem;">Ver todos los resultados (18)</button>
+        </div>
+    </div>
+
+    <!-- Carrito Sidebar (contenido generado por main.js + localStorage) -->
+    <div id="cart-sidebar" class="cart-sidebar d-flex flex-column">
+        <div class="cart-header d-flex justify-between align-center p-md border-bottom border-light">
+            <h3 class="d-flex align-center gap-sm font-bold m-0"><i class="ph ph-shopping-bag text-accent"></i> TU CARRITO (<span class="cart-count-label">0</span>)</h3>
+            <button type="button" id="close-cart" class="icon-btn text-secondary" aria-label="Cerrar carrito"><i class="ph ph-x"></i></button>
+        </div>
+
+        <div id="cart-items-root" class="cart-items custom-scrollbar p-md flex-1" style="overflow-y: auto;" aria-live="polite"></div>
+
+        <div class="cart-footer p-md border-top border-light bg-surface mt-auto">
+            <div class="d-flex justify-between text-sm mb-sm text-secondary">
+                <span>Subtotal</span>
+                <span class="js-cart-subtotal">$0</span>
+            </div>
+            <div class="d-flex justify-between text-sm mb-md">
+                <span class="text-secondary">Envío</span>
+                <span class="text-accent font-bold uppercase tracking-wider">Gratis</span>
+            </div>
+
+            <div class="d-flex justify-between align-center mb-lg border-top border-light pt-sm pb-sm">
+                <span class="font-bold uppercase tracking-wider">Total</span>
+                <span class="font-heading js-cart-total" style="font-size: 1.5rem; font-weight: 700;">$0</span>
+            </div>
+
+            <button type="button" class="btn btn-primary w-100 mb-md" style="padding: 1rem; font-size: 1.125rem;">Finalizar Compra</button>
+            <div class="text-center">
+                <a href="catalogo.html" class="text-xs text-secondary hover-text-primary">Seguir comprando</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="products-data.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

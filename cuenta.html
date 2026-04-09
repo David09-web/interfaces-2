@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Cuenta | Elite Boots</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="d-flex flex-column" style="min-height: 100vh;">
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container d-flex align-center justify-between">
+            <a href="index.html" class="logo d-flex align-center gap-sm">
+                <i class="ph-fill ph-lightning text-accent" style="font-size: 1.5rem;"></i>
+                <span class="logo-text">ELITE BOOTS</span>
+            </a>
+            
+            <div class="search-bar d-flex align-center">
+                <i class="ph ph-magnifying-glass text-secondary"></i>
+                <input type="text" placeholder="Buscar guayos (Nike, Adidas...)">
+            </div>
+
+            <nav class="nav-links d-flex gap-lg">
+                <a href="catalogo.html">Catálogo</a>
+                <a href="catalogo.html?v=novedades">Novedades</a>
+                <a href="catalogo.html?v=ofertas">Ofertas</a>
+            </nav>
+
+            <div class="header-actions d-flex gap-md align-center">
+                <div class="cart-wrapper">
+                    <button class="action-btn cart-btn">
+                        <i class="ph ph-shopping-cart"></i>
+                        <span class="cart-badge">2</span>
+                    </button>
+                </div>
+                <a href="cuenta.html" class="action-btn auth-avatar" style="border-bottom: 2px solid var(--color-accent);"><img src="https://ui-avatars.com/api/?name=David&background=333&color=fff" alt="User"></a>
+            </div>
+        </div>
+    </header>
+
+    <main id="app" class="flex-1" style="padding-top: 0px;">
+        <!-- Account Content -->
+        <div class="account-content p-xl">
+            <!-- Header Section -->
+            <div class="d-flex justify-between align-start gap-md mb-xl" style="border-left: 3px solid var(--color-accent); padding-left: 1.5rem;">
+                <div>
+                    <h1 class="hero-title m-0 text-primary" style="font-size: 2.5rem; text-shadow:none;">MI CUENTA / <span class="text-secondary">HISTORIAL DE PEDIDOS</span></h1>
+                    <p class="text-secondary mt-xs text-sm">Gestiona tus compras recientes y haz seguimiento a tus envíos.</p>
+                </div>
+                <button type="button" id="logout-btn" class="btn btn-outline text-xs" style="padding: 0.6rem 0.9rem;">
+                    <i class="ph ph-sign-out"></i> CERRAR SESIÓN
+                </button>
+            </div>
+
+            <section class="account-section mb-xl" aria-labelledby="account-section-pedidos">
+                <header class="account-section__head">
+                    <h2 id="account-section-pedidos" class="account-section__title d-flex align-center gap-sm text-primary uppercase font-bold tracking-wider m-0">
+                        <i class="ph ph-package text-accent" style="font-size: 1.25rem;" aria-hidden="true"></i> PEDIDOS RECIENTES
+                    </h2>
+                </header>
+                <div class="account-section__body">
+            
+            <!-- Order 1 -->
+            <div class="order-card bg-elevated border-light rounded p-lg mb-xl">
+                <div class="d-flex justify-between align-center border-bottom border-light pb-md mb-md">
+                    <div class="d-flex gap-xl">
+                        <div>
+                            <div class="text-xs text-secondary uppercase tracking-wider mb-xs">Número de pedido</div>
+                            <div class="font-bold font-heading text-lg">#EB1055</div>
+                        </div>
+                        <div>
+                            <div class="text-xs text-secondary uppercase tracking-wider mb-xs">Fecha</div>
+                            <div class="font-bold">15/10/2026</div>
+                        </div>
+                        <div>
+                            <div class="text-xs text-secondary uppercase tracking-wider mb-xs">Total</div>
+                            <div class="font-bold text-accent">$2,699,700 COP</div>
+                        </div>
+                    </div>
+                    <div class="badge-status bg-accent" style="color: black; padding: 6px 16px; border-radius: var(--radius-pill); font-weight: 700; font-size: 0.75rem; text-transform: uppercase;">
+                        EN CAMINO
+                    </div>
+                </div>
+
+                <!-- Products in Order -->
+                <div class="grid" style="grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 2rem;">
+                    <!-- Prod 1 -->
+                    <div class="d-flex align-center gap-md bg-elevated rounded p-sm">
+                        <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=100&auto=format&fit=crop" style="width: 50px; height: 50px; object-fit: cover; border-radius: 4px;">
+                        <div>
+                            <div class="text-xs font-bold text-primary">Nike Mercurial X1</div>
+                            <div class="text-secondary" style="font-size: 0.65rem;">Volt/Black</div>
+                            <div class="text-accent" style="font-size: 0.65rem;">Talla 42</div>
+                        </div>
+                    </div>
+                    <!-- Prod 2 -->
+                    <div class="d-flex align-center gap-md bg-elevated rounded p-sm">
+                        <img src="https://images.unsplash.com/photo-1511886929837-354d827aae26?w=100&auto=format&fit=crop" style="width: 50px; height: 50px; object-fit: cover; border-radius: 4px;">
+                        <div>
+                            <div class="text-xs font-bold text-primary">Adidas Predator Accuracy</div>
+                            <div class="text-secondary" style="font-size: 0.65rem;">Black/Pink</div>
+                            <div class="text-accent" style="font-size: 0.65rem;">Talla 41</div>
+                        </div>
+                    </div>
+                    <!-- Prod 3 -->
+                    <div class="d-flex align-center gap-md bg-elevated rounded p-sm">
+                        <img src="https://images.unsplash.com/photo-1551280857-2b9eb00d8cc4?w=100&auto=format&fit=crop" style="width: 50px; height: 50px; object-fit: cover; border-radius: 4px;">
+                        <div>
+                            <div class="text-xs font-bold text-primary">Puma Future Ultimate</div>
+                            <div class="text-secondary" style="font-size: 0.65rem;">White/Blue</div>
+                            <div class="text-accent" style="font-size: 0.65rem;">Talla 43</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tracking Line -->
+                <div class="text-xs text-secondary uppercase tracking-wider mb-sm">Seguimiento de Estado</div>
+                <div class="tracking-pipeline" style="position: relative; margin-top: 2rem; margin-bottom: 3rem;">
+                    <div class="line-bg" style="position: absolute; top: 8px; left: 0; width: 100%; height: 2px; background-color: var(--color-border); z-index: 1;"></div>
+                    <div class="line-fill" style="position: absolute; top: 8px; left: 0; width: 75%; height: 2px; background-color: var(--color-accent); z-index: 2;"></div>
+                    
+                    <div class="d-flex justify-between position-relative" style="z-index: 3;">
+                        <div class="text-center" style="flex: 1; min-width: 0;">
+                            <div class="dot active"></div>
+                            <div class="text-success text-xs tracking-wider uppercase mt-xs" style="font-size: 0.6rem; line-height: 1.25;">PAGO RECIBIDO</div>
+                        </div>
+                        <div class="text-center" style="flex: 1; min-width: 0;">
+                            <div class="dot active"></div>
+                            <div class="text-success text-xs tracking-wider uppercase mt-xs" style="font-size: 0.6rem; line-height: 1.25;">EMPACADO</div>
+                        </div>
+                        <div class="text-center" style="flex: 1; min-width: 0;">
+                            <div class="dot active"></div>
+                            <div class="text-success text-xs tracking-wider uppercase mt-xs" style="font-size: 0.6rem; line-height: 1.25;">DESPACHADO</div>
+                        </div>
+                        <div class="text-center" style="flex: 1; min-width: 0;">
+                            <div class="dot active"></div>
+                            <div class="text-success text-xs tracking-wider uppercase mt-xs" style="font-size: 0.6rem; line-height: 1.25;">EN CAMINO</div>
+                        </div>
+                        <div class="text-center" style="flex: 1; min-width: 0;">
+                            <div class="dot pending"></div>
+                            <div class="text-secondary text-xs tracking-wider uppercase mt-xs" style="font-size: 0.6rem; line-height: 1.25;">ENTREGADO</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-right">
+                    <button class="btn btn-primary" style="padding: 0.5rem 2rem;">VER DETALLES</button>
+                </div>
+            </div>
+
+            <!-- Order 2 -->
+            <div class="order-card bg-elevated border-light rounded p-lg">
+                <div class="d-flex justify-between align-center border-bottom border-light pb-md mb-md">
+                    <div class="d-flex gap-xl">
+                        <div>
+                            <div class="text-xs text-secondary uppercase tracking-wider mb-xs">Número de pedido</div>
+                            <div class="font-bold font-heading text-lg">#EB1042</div>
+                        </div>
+                        <div>
+                            <div class="text-xs text-secondary uppercase tracking-wider mb-xs">Fecha</div>
+                            <div class="font-bold">05/09/2026</div>
+                        </div>
+                        <div>
+                            <div class="text-xs text-secondary uppercase tracking-wider mb-xs">Total</div>
+                            <div class="font-bold text-accent">$899,900 COP</div>
+                        </div>
+                    </div>
+                    <div class="badge-status bg-border text-primary" style="background-color: #3f3f46; padding: 6px 16px; border-radius: var(--radius-pill); font-weight: 700; font-size: 0.75rem; text-transform: uppercase;">
+                        ENTREGADO
+                    </div>
+                </div>
+
+                <!-- Products in Order -->
+                <div class="grid" style="grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 2rem;">
+                    <!-- Prod 1 -->
+                    <div class="d-flex align-center gap-md bg-elevated rounded p-sm">
+                        <img src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=100&auto=format&fit=crop" style="width: 50px; height: 50px; object-fit: cover; border-radius: 4px;">
+                        <div>
+                            <div class="text-xs font-bold text-primary">Nike Mercurial Vapor 15</div>
+                            <div class="text-secondary" style="font-size: 0.65rem;">Elite/Yellow</div>
+                            <div class="text-accent" style="font-size: 0.65rem;">Talla 42</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tracking Line -->
+                <div class="text-xs text-secondary uppercase tracking-wider mb-sm">Seguimiento de Estado</div>
+                <div class="tracking-pipeline" style="position: relative; margin-top: 2rem; margin-bottom: 3rem;">
+                    <div class="line-bg" style="position: absolute; top: 8px; left: 0; width: 100%; height: 2px; background-color: var(--color-border); z-index: 1;"></div>
+                    <div class="line-fill" style="position: absolute; top: 8px; left: 0; width: 100%; height: 2px; background-color: var(--color-accent); z-index: 2;"></div>
+                    
+                    <div class="d-flex justify-between position-relative" style="z-index: 3;">
+                        <div class="text-center" style="flex: 1; min-width: 0;">
+                            <div class="dot active"></div>
+                            <div class="text-success text-xs tracking-wider uppercase mt-xs" style="font-size: 0.6rem; line-height: 1.25;">PAGO RECIBIDO</div>
+                        </div>
+                        <div class="text-center" style="flex: 1; min-width: 0;">
+                            <div class="dot active"></div>
+                            <div class="text-success text-xs tracking-wider uppercase mt-xs" style="font-size: 0.6rem; line-height: 1.25;">EMPACADO</div>
+                        </div>
+                        <div class="text-center" style="flex: 1; min-width: 0;">
+                            <div class="dot active"></div>
+                            <div class="text-success text-xs tracking-wider uppercase mt-xs" style="font-size: 0.6rem; line-height: 1.25;">DESPACHADO</div>
+                        </div>
+                        <div class="text-center" style="flex: 1; min-width: 0;">
+                            <div class="dot active"></div>
+                            <div class="text-success text-xs tracking-wider uppercase mt-xs" style="font-size: 0.6rem; line-height: 1.25;">EN CAMINO</div>
+                        </div>
+                        <div class="text-center" style="flex: 1; min-width: 0;">
+                            <div class="dot active"></div>
+                            <div class="text-success text-xs tracking-wider uppercase mt-xs" style="font-size: 0.6rem; line-height: 1.25;">ENTREGADO</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-right">
+                    <button class="btn btn-primary" style="padding: 0.5rem 2rem;">VER DETALLES</button>
+                </div>
+            </div>
+
+                </div>
+            </section>
+
+            <section class="account-section mb-xl" aria-labelledby="account-section-direcciones">
+                <header class="account-section__head">
+                    <h2 id="account-section-direcciones" class="account-section__title d-flex align-center gap-sm text-primary uppercase font-bold tracking-wider m-0">
+                        <i class="ph ph-map-pin text-accent" style="font-size: 1.25rem;" aria-hidden="true"></i> GESTIÓN DE DIRECCIONES
+                    </h2>
+                </header>
+                <div class="account-section__body">
+            <div id="account-address-grid" class="grid" style="grid-template-columns: repeat(3, 1fr); gap: 1rem;">
+                <button type="button" id="add-address-btn" class="d-flex flex-column align-center justify-center border-light rounded p-md cursor-pointer hover-text-primary text-secondary bg-transparent" style="border: 1px dashed var(--color-border); transition: all 0.2s;">
+                    <div class="bg-surface rounded d-flex align-center justify-center mb-sm" style="width: 40px; height: 40px;"><i class="ph ph-plus text-lg"></i></div>
+                    <span class="text-xs font-bold tracking-wider uppercase">AÑADIR NUEVA DIRECCIÓN</span>
+                </button>
+            </div>
+            <form id="address-form" class="bg-surface border-light rounded p-md mt-md" style="display: none;">
+                <div class="d-flex justify-between align-center mb-md">
+                    <h4 id="address-form-title" class="m-0 text-primary uppercase tracking-wider" style="font-size: 0.85rem;">Nueva dirección</h4>
+                    <button type="button" id="address-form-cancel-top" class="icon-btn text-secondary" aria-label="Cerrar formulario"><i class="ph ph-x"></i></button>
+                </div>
+
+                <div class="grid" style="grid-template-columns: repeat(2, 1fr); gap: 0.75rem;">
+                    <label class="text-xs text-secondary">Tipo
+                        <input id="address-label" name="label" type="text" class="w-100 mt-xs" placeholder="Casa / Oficina" required style="background: var(--color-bg-main); border: 1px solid var(--color-border); color: var(--color-text-primary); border-radius: 8px; padding: 0.6rem;">
+                    </label>
+                    <label class="text-xs text-secondary">Nombre
+                        <input id="address-name" name="name" type="text" class="w-100 mt-xs" placeholder="Nombre de contacto" required style="background: var(--color-bg-main); border: 1px solid var(--color-border); color: var(--color-text-primary); border-radius: 8px; padding: 0.6rem;">
+                    </label>
+                    <label class="text-xs text-secondary" style="grid-column: 1 / -1;">Dirección
+                        <input id="address-line1" name="line1" type="text" class="w-100 mt-xs" placeholder="Calle, carrera, número..." required style="background: var(--color-bg-main); border: 1px solid var(--color-border); color: var(--color-text-primary); border-radius: 8px; padding: 0.6rem;">
+                    </label>
+                    <label class="text-xs text-secondary">Ciudad
+                        <input id="address-city" name="city" type="text" class="w-100 mt-xs" placeholder="Ciudad" required style="background: var(--color-bg-main); border: 1px solid var(--color-border); color: var(--color-text-primary); border-radius: 8px; padding: 0.6rem;">
+                    </label>
+                    <label class="text-xs text-secondary">Teléfono
+                        <input id="address-phone" name="phone" type="tel" class="w-100 mt-xs" placeholder="3001234567" required style="background: var(--color-bg-main); border: 1px solid var(--color-border); color: var(--color-text-primary); border-radius: 8px; padding: 0.6rem;">
+                    </label>
+                </div>
+
+                <div class="d-flex gap-sm mt-md">
+                    <button type="submit" class="btn btn-primary flex-1">GUARDAR</button>
+                    <button type="button" id="address-form-cancel" class="btn btn-outline flex-1">CANCELAR</button>
+                </div>
+            </form>
+                </div>
+            </section>
+            
+            <div class="d-flex justify-between align-center mb-md mt-xl">
+                <h3 class="d-flex align-center gap-sm text-primary uppercase font-bold tracking-wider"><i class="ph ph-trend-up text-accent" style="font-size: 1.25rem;"></i> DESTACADOS DE LA SEMANA</h3>
+                <a href="catalogo.html" class="text-accent text-xs font-bold uppercase hover-text-primary">Ver Catálogo Completo</a>
+            </div>
+
+            <!-- Products -->
+            <div class="grid products-grid">
+                <!-- Product 1 -->
+                <div class="product-card" style="box-shadow: none;">
+                    <div class="product-img-wrapper" style="height: 200px; padding: 1rem;">
+                        <span class="product-surface-tag badge-surface bg-accent text-inverse">NUEVO</span>
+                        <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=800&auto=format&fit=crop" alt="Nike Mercurial Vapor 15 Elite FG">
+                    </div>
+                    <div class="product-info" style="padding: 1rem;">
+                        <h4 class="product-title" style="font-size: 0.8rem;">Nike Mercurial Vapor 15 Elite FG</h4>
+                        <div class="product-price mb-sm text-accent" style="font-size: 1rem;">$1,199,900</div>
+                        <a href="producto.html?id=nike-mercurial-v15-elite-fg" class="text-xs text-secondary d-flex align-center gap-xs">Ver Detalle <i class="ph ph-arrow-right"></i></a>
+                    </div>
+                </div>
+                 <!-- Product 2 -->
+                <div class="product-card" style="box-shadow: none;">
+                    <div class="product-img-wrapper" style="height: 200px; padding: 1rem;">
+                        <span class="product-surface-tag badge-surface bg-accent text-inverse">NUEVO</span>
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&auto=format&fit=crop" alt="Adidas Predator Accuracy.1 L FG">
+                    </div>
+                    <div class="product-info" style="padding: 1rem;">
+                        <h4 class="product-title" style="font-size: 0.8rem;">Adidas Predator Accuracy.1 L FG</h4>
+                        <div class="product-price mb-sm text-accent" style="font-size: 1rem;">$1,049,900</div>
+                        <a href="producto.html?id=adidas-predator-accuracy-fg" class="text-xs text-secondary d-flex align-center gap-xs">Ver Detalle <i class="ph ph-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card" style="box-shadow: none;">
+                    <div class="product-img-wrapper" style="height: 200px; padding: 1rem;">
+                        <span class="product-surface-tag badge-surface bg-accent text-inverse">NUEVO</span>
+                        <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=800&auto=format&fit=crop" alt="Puma Future Ultimate FG/AG">
+                    </div>
+                    <div class="product-info" style="padding: 1rem;">
+                        <h4 class="product-title" style="font-size: 0.8rem;">Puma Future Ultimate FG/AG</h4>
+                        <div class="product-price mb-sm text-accent" style="font-size: 1rem;">$949,900</div>
+                        <a href="producto.html?id=puma-future-ultimate-fgag" class="text-xs text-secondary d-flex align-center gap-xs">Ver Detalle <i class="ph ph-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="product-card" style="box-shadow: none;">
+                    <div class="product-img-wrapper" style="height: 200px; padding: 1rem;">
+                        <span class="product-surface-tag badge-surface bg-accent text-inverse">NUEVO</span>
+                        <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTq1chNhJeiU4ZJZUznnbqinNvqwy9ue6lhFXQQDrab3E7WVh7zAoHAo14gf-d_lgvs4wej2ys9xkQ7hF8UQUwaZPBqNblCHA" alt="Nike Mercurial Vapor 16 Elite FG">
+                    </div>
+                    <div class="product-info" style="padding: 1rem;">
+                        <h4 class="product-title" style="font-size: 0.8rem;">Nike Mercurial Vapor 16 Elite FG</h4>
+                        <div class="product-price mb-sm text-accent" style="font-size: 1rem;">$1,299,900</div>
+                        <a href="producto.html?id=nike-vapor-16-elite-fg" class="text-xs text-secondary d-flex align-center gap-xs">Ver Detalle <i class="ph ph-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- FOOTER MINIMALISTA (Para dashboard) -->
+    <footer class="footer mt-0" style="padding: 1.5rem 0; background-color: var(--color-bg-surface);">
+        <div class="container d-flex justify-between align-center text-secondary text-xs">
+            <span>&copy; 2026 ELITE BOOTS. All rights reserved.</span>
+            <div class="d-flex gap-md">
+                <a href="#">Terms</a>
+                <a href="#">Privacy</a>
+                <a href="#">Support</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- OVERLAYS (CARRITO Y BÚSQUEDA) — mismos que index para que main.js funcione -->
+    <div id="overlay-backdrop" class="overlay-backdrop"></div>
+
+    <div id="search-modal" class="search-modal custom-scrollbar">
+        <div class="search-modal-header d-flex justify-between align-center mb-md">
+            <div class="search-bar d-flex align-center w-100" style="max-width: none;">
+                <i class="ph ph-magnifying-glass text-secondary"></i>
+                <input type="text" placeholder="NIKE MERCURIAL..." id="advanced-search-input" value="NIKE MERCUR">
+                <button id="close-search" class="icon-btn text-secondary"><i class="ph ph-x"></i></button>
+            </div>
+        </div>
+        <div class="search-modal-content">
+            <h5 class="text-xs text-secondary uppercase tracking-wider mb-sm">PRODUCTOS SUGERIDOS</h5>
+            <div id="search-suggestions" class="d-flex flex-column gap-sm mb-lg"></div>
+
+            <h5 class="text-xs text-secondary uppercase tracking-wider mb-sm">BÚSQUEDAS RECIENTES</h5>
+            <ul id="search-recents" class="text-sm text-secondary mb-lg d-flex flex-column gap-xs"></ul>
+
+            <h5 class="text-xs text-secondary uppercase tracking-wider mb-sm">COINCIDENCIAS SKU</h5>
+            <div id="search-sku" class="sku-match mb-xl bg-main border-light p-md rounded d-flex align-center justify-between">
+                <div class="d-flex align-center gap-sm">
+                    <i class="ph ph-barcode text-accent" style="font-size: 1.5rem;"></i>
+                    <div>
+                        <div class="text-xs text-secondary">Código de producto encontrado</div>
+                        <div class="text-accent font-bold">SKU: NIKE-MV15-V</div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="btn btn-primary w-100" style="padding: 1rem;">Ver todos los resultados (18)</button>
+        </div>
+    </div>
+
+    <div id="cart-sidebar" class="cart-sidebar d-flex flex-column">
+        <div class="cart-header d-flex justify-between align-center p-md border-bottom border-light">
+            <h3 class="d-flex align-center gap-sm font-bold m-0"><i class="ph ph-shopping-bag text-accent"></i> TU CARRITO (<span class="cart-count-label">0</span>)</h3>
+            <button type="button" id="close-cart" class="icon-btn text-secondary" aria-label="Cerrar carrito"><i class="ph ph-x"></i></button>
+        </div>
+
+        <div id="cart-items-root" class="cart-items custom-scrollbar p-md flex-1" style="overflow-y: auto;" aria-live="polite"></div>
+
+        <div class="cart-footer p-md border-top border-light bg-surface mt-auto">
+            <div class="d-flex justify-between text-sm mb-sm text-secondary">
+                <span>Subtotal</span>
+                <span class="js-cart-subtotal">$0</span>
+            </div>
+            <div class="d-flex justify-between text-sm mb-md">
+                <span class="text-secondary">Envío</span>
+                <span class="text-accent font-bold uppercase tracking-wider">Gratis</span>
+            </div>
+
+            <div class="d-flex justify-between align-center mb-lg border-top border-light pt-sm pb-sm">
+                <span class="font-bold uppercase tracking-wider">Total</span>
+                <span class="font-heading js-cart-total" style="font-size: 1.5rem; font-weight: 700;">$0</span>
+            </div>
+
+            <button type="button" class="btn btn-primary w-100 mb-md" style="padding: 1rem; font-size: 1.125rem;">Finalizar Compra</button>
+            <div class="text-center">
+                <a href="catalogo.html" class="text-xs text-secondary hover-text-primary">Seguir comprando</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="products-data.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
